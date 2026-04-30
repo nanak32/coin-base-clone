@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { AnimatePresence } from 'motion/react';
 
+const API = import.meta.env.VITE_API_URL;
 
 const TABS = ['Top', 'Crypto', 'Stocks', 'Predictions', 'Perpetuals', 'Futures'];
 
@@ -252,8 +253,8 @@ const DropdownSearch = ({ query }) => {
 			transition={{ duration: 0.15, ease: 'easeOut' }}
 			className="absolute top-full left-0 w-full z-50 pointer-events-none"
 		>
-			<div className="w-full max-w-[1228px] mx-auto px-8 lg:px-12 pointer-events-none">
-				<div className="ml-auto w-full max-w-[680px] bg-white rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] overflow-hidden pointer-events-auto">
+			<div className="w-full max-w-307 mx-auto px-8 lg:px-12 pointer-events-none">
+				<div className="ml-auto w-full max-w-170 bg-white rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] overflow-hidden pointer-events-auto">
 					{/* Tabs */}
 					<div className="flex items-center gap-1.5 px-4 pt-4 pb-3">
 						{TABS.map(tab => (

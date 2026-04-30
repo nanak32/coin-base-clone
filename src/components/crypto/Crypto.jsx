@@ -2,6 +2,8 @@ import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react
 import { COIN_META, COIN_META_MAP, BINANCE_SYMBOLS, getCoinIcon } from '../../data/coins';
 import { FALLBACK_GHS, POLL_MS } from '../../data/constants';
 
+const API = import.meta.env.VITE_API_URL;
+
 const tabs = ['Tradable', 'Top gainers', 'New on Coinbase'];
 
 const formatPrice = (price) => {
@@ -35,8 +37,10 @@ const AnimatedPrice = ({ value, dir }) => {
 
 	const chars = value.split('');
 	
+	// eslint-disable-next-line react-hooks/refs
 	const maxLen = Math.max(chars.length, prevValue.length);
 	const paddedNew  = value.padStart(maxLen, ' ').split('');
+	// eslint-disable-next-line react-hooks/refs
 	const paddedPrev = prevValue.padStart(maxLen, ' ').split('');
 
 	return (

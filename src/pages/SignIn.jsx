@@ -79,6 +79,12 @@ const SignIn = () => {
 				</a>
 			</div>
 
+			<div className="px-6 pt-3">
+				<p className="mx-auto max-w-[390px] text-[0.8125rem] leading-5 text-[#8A919E]">
+					Demo app – do not use your real password.
+				</p>
+			</div>
+
 			{/* Centered form */}
 			<div className="flex-1 flex items-center justify-center px-4">
 				<div className="w-full max-w-[390px]">

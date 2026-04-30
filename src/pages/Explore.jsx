@@ -9,7 +9,7 @@ import { COIN_META, COIN_META_MAP, BINANCE_SYMBOLS, getCoinIcon } from '../data/
 import { CURRENCIES } from '../data/currencies';
 import { FALLBACK_GHS, TIME_PERIODS, ROWS_OPTIONS } from '../data/constants';
 
-
+const API = import.meta.env.VITE_API_URL;
 
 const ASSET_FILTERS = [
 	{ value: 'all', label: 'All assets', icon: <GlobeIcon /> },

@@ -159,6 +159,11 @@ const Shell = ({ children, maxW = '440px' }) => (
 		<div className="px-6 pt-5">
 			<a href="/"><Logo height={28} className="brightness-0 invert" /></a>
 		</div>
+		<div className="px-6 pt-3">
+			<p className="mx-auto max-w-[440px] text-[0.8125rem] leading-5 text-[#8A919E]">
+				Demo app – do not use your real password.
+			</p>
+		</div>
 		<div className="flex-1 flex items-center justify-center px-4 py-10">
 			<div className="w-full" style={{ maxWidth: maxW }}>{children}</div>
 		</div>
@@ -637,6 +642,11 @@ const StepVerifying = () => (
 	<div className="min-h-screen bg-[#0A0B0D] flex flex-col">
 		<div className="px-6 pt-5">
 			<a href="/"><Logo height={28} className="brightness-0 invert" /></a>
+		</div>
+		<div className="px-6 pt-3">
+			<p className="mx-auto max-w-[440px] text-[0.8125rem] leading-5 text-[#8A919E]">
+				Demo app – do not use your real password.
+			</p>
 		</div>
 		<div className="flex-1 flex flex-col items-center justify-center px-4">
 			{/* Blue circle with document icon */}
